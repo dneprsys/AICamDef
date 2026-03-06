@@ -1,0 +1,8 @@
+{
+  "name": "AI Security Cam",
+  "description": "Умная камера видеонаблюдения, которая использует Gemini Live API для обнаружения людей и автоматической записи видео.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
